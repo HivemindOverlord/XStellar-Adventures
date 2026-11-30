@@ -84,6 +84,7 @@ jobs:
         with:
           name: xstellar-adventures-release.aab
           path: client/android/app/build/outputs/bundle/release/app-release.aab
+          retention-days: 3
 
       - name: Publish to Google Play
         uses: r0adkll/upload-google-play@v1
